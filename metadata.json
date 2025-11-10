@@ -1,0 +1,7 @@
+{
+  "name": "QR Shield",
+  "description": "An advanced QR code authenticity checker that uses AI-powered validation to instantly verify whether a scanned QR code is authentic or potentially malicious, ensuring you scan smart and stay secure.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
